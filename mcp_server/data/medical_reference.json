@@ -1,0 +1,18 @@
+{
+  "symptom_conditions": {
+    "fièvre": ["Infection bactérienne", "Infection virale", "Inflammation"],
+    "toux": ["Infection respiratoire", "Asthme", "Allergie"],
+    "douleur abdominale": ["Gastro-entérite", "Appendicite", "Colique"],
+    "maux de tête": ["Migraine", "Tension musculaire", "Hypertension"],
+    "fatigue": ["Anémie", "Infection virale", "Dépression", "Hypothyroïdie"],
+    "nausées": ["Gastro-entérite", "Grossesse", "Intoxication alimentaire"],
+    "douleur thoracique": ["Problème cardiaque", "Pleurésie", "Anxiété"],
+    "dyspnée": ["Asthme", "Pneumonie", "Insuffisance cardiaque"],
+    "vertiges": ["Trouble vestibulaire", "Hypotension", "Anémie"],
+    "éruption cutanée": ["Allergie", "Infection cutanée", "Maladie auto-immune"]
+  },
+  "red_flags": [
+    "douleur thoracique", "difficultés respiratoires", "perte de conscience",
+    "saignement important", "paralysie", "confusion mentale", "fièvre très élevée"
+  ]
+}

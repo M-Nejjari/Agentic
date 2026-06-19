@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "medical_system": "./app/graph.py:graph"
+  },
+  "env": "../.env"
+}
